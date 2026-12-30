@@ -157,6 +157,11 @@ jobs:
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
         with:
           name: lcov.info
+          path: ${{ runner.temp }}/lcov
+      # The artifact comes from a job that ran foreign code: unpacked into the
+      # checkout, a planted `.octocov.yml` or `.git/config` would steer octocov.
+      - name: take lcov.info alone
+        run: cp "$RUNNER_TEMP/lcov/lcov.info" lcov.info && test "$(head -c 3 lcov.info)" = "SF:"
       - name: octocov
         env:
           OCTOCOV_GITHUB_TOKEN: ${{ github.token }}

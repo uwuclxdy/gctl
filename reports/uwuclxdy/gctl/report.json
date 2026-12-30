@@ -1,20 +1,20 @@
 {
   "repository": "uwuclxdy/gctl",
   "ref": "refs/heads/mommy",
-  "commit": "a5bd83160417d2f5a24fa3b1d8d010bac07a147c",
+  "commit": "16623426c4a6cfc7833af19bc30eed72d304aa1e",
   "base_ref": "refs/heads/mommy",
   "coverage": {
     "type": "loc",
     "format": "LCOV",
     "total": 8863,
-    "covered": 7990,
+    "covered": 7988,
     "files": [
       {
         "type": "loc",
         "file": "/home/runner/work/gctl/gctl/crates/gctl-proto/src/bind.rs",
         "normalized_path": "crates/gctl-proto/src/bind.rs",
         "total": 28,
-        "covered": 28,
+        "covered": 26,
         "blocks": [
           {
             "type": "loc",
@@ -153,8 +153,8 @@
             "type": "loc",
             "start_line": 99,
             "end_line": 99,
-            "count": 223,
-            "count_u64": 223
+            "count": 0,
+            "count_u64": 0
           },
           {
             "type": "loc",
@@ -167,8 +167,8 @@
             "type": "loc",
             "start_line": 101,
             "end_line": 101,
-            "count": 223,
-            "count_u64": 223
+            "count": 0,
+            "count_u64": 0
           },
           {
             "type": "loc",
@@ -15244,15 +15244,15 @@
             "type": "loc",
             "start_line": 73,
             "end_line": 73,
-            "count": 1531,
-            "count_u64": 1531
+            "count": 1532,
+            "count_u64": 1532
           },
           {
             "type": "loc",
             "start_line": 75,
             "end_line": 75,
-            "count": 1325,
-            "count_u64": 1325
+            "count": 1324,
+            "count_u64": 1324
           },
           {
             "type": "loc",
@@ -16434,22 +16434,22 @@
             "type": "loc",
             "start_line": 356,
             "end_line": 356,
-            "count": 13273,
-            "count_u64": 13273
+            "count": 13387,
+            "count_u64": 13387
           },
           {
             "type": "loc",
             "start_line": 357,
             "end_line": 357,
-            "count": 13273,
-            "count_u64": 13273
+            "count": 13387,
+            "count_u64": 13387
           },
           {
             "type": "loc",
             "start_line": 358,
             "end_line": 358,
-            "count": 13273,
-            "count_u64": 13273
+            "count": 13387,
+            "count_u64": 13387
           },
           {
             "type": "loc",
@@ -62650,6 +62650,6 @@
       }
     ]
   },
-  "test_execution_time": 168000000000,
-  "timestamp": "2026-12-22T17:53:09.963865141Z"
+  "test_execution_time": 222000000000,
+  "timestamp": "2026-12-30T09:35:32.573768991Z"
 }
